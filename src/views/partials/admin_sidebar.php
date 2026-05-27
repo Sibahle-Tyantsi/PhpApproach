@@ -8,6 +8,7 @@
         <a href="/admin-dashboard/qr-generator">QR Generator</a>
         <a href="/admin-dashboard/users">Users</a>
         <a href="/admin-dashboard/settings">Settings</a>
+        <a href="/admin-dashboard/loopera">loopera</a>
         <a href="/logout">Logout</a>
     </nav>
 </aside>

@@ -144,6 +144,12 @@ switch ($path) {
         view('admin/settings', compact('title', 'user'));
         break;
 
+    case '/admin-dashboard/loopera':
+        $title = 'loopera | Clock-It';
+        $user = $adminUser;
+        view('experiments/view_loopera', compact('title', 'user'));
+        break;          
+
     default:
         http_response_code(404);
         $title = 'Not Found | Clock-It';
